@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grab the Mic</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- ГОЛОВНЕ МЕНЮ -->
+    <!-- ========================= -->
+
+    <section id="menu-screen" class="screen active">
+
+        <div class="logo">
+            🎤
+        </div>
+
+        <h1>Grab the Mic</h1>
+
+        <button id="start-btn" class="btn btn-primary">
+            START
+        </button>
+
+        <button id="settings-btn" class="btn">
+            SETTINGS
+        </button>
+
+        <div class="footer">
+            Made with ❤️
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- ЕКРАН ГРИ -->
+    <!-- ========================= -->
+
+    <section id="game-screen" class="screen">
+
+        <header class="game-header">
+
+            <button id="back-btn" class="icon-btn">
+                ←
+            </button>
+
+            <div id="timer-container">
+
+                <svg width="80" height="80">
+
+                    <circle
+                        id="timer-bg"
+                        cx="40"
+                        cy="40"
+                        r="34">
+                    </circle>
+
+                    <circle
+                        id="timer-progress"
+                        cx="40"
+                        cy="40"
+                        r="34">
+                    </circle>
+
+                </svg>
+
+                <span id="timer-text">
+                    10
+                </span>
+
+            </div>
+
+        </header>
+
+        <main id="word-container">
+
+            <div id="word">
+                READY?
+            </div>
+
+        </main>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- НАЛАШТУВАННЯ -->
+    <!-- ========================= -->
+
+    <div id="settings-modal" class="modal hidden">
+
+        <div class="modal-window">
+
+            <h2>Settings</h2>
+
+            <!-- Language -->
+
+            <div class="setting">
+
+                <label for="language-select">
+
+                    Language
+
+                </label>
+
+                <select id="language-select">
+
+                    <option value="mixed">Mixed</option>
+
+                    <option value="ua">Українська</option>
+
+                    <option value="en">English</option>
+
+                </select>
+
+            </div>
+
+            <!-- Timer -->
+
+            <div class="setting">
+
+                <label for="timer-select">
+
+                    Timer
+
+                </label>
+
+                <select id="timer-select">
+
+                    <option value="10">10 sec</option>
+
+                    <option value="30">30 sec</option>
+
+                    <option value="0">No timer</option>
+
+                </select>
+
+            </div>
+
+            <!-- Category -->
+
+            <div class="setting">
+
+                <label for="category-select">
+
+                    Category
+
+                </label>
+
+                <select id="category-select">
+
+                    <option value="all">All</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="party">Party</option>
+                    <option value="love">Love</option>
+                    <option value="nature">Nature</option>
+                    <option value="weather">Weather</option>
+                    <option value="time">Time</option>
+                    <option value="body">Body</option>
+                    <option value="emotions">Emotions</option>
+
+                </select>
+
+            </div>
+
+            <button
+                id="save-settings-btn"
+                class="btn btn-primary">
+
+                Save
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
